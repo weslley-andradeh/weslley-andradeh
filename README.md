@@ -7,7 +7,7 @@ Especialista em **Java**, com sólida experiência em sistemas legados e de miss
 ## Tecnologias
 
 - **Linguagens e plataformas:** Java, COBOL, CICS
-- **Banco de dados:** DB2
+- **Banco de dados:** DB2, Oracle
 - **Observabilidade e busca:** Dynatrace, Elasticsearch
 - **IA aplicada ao desenvolvimento:** Devin, engenharia de prompts
 - **Cloud:** AWS (certificação AWS Essentials)
