@@ -18,3 +18,13 @@ Especialista em **Java**, com sólida experiência em sistemas legados e de miss
 - 💼 Analista Sênior na F1rst Tecnologia
 - ☁️ Certificado em AWS Essentials
 - 🚀 Interesse em projetos que conectem sistemas legados, performance e IA
+
+## 📡 Projeto em destaque — Radar de Preços
+
+**O preço caiu? Você fica sabendo primeiro.**
+
+Cole o link de um produto e receba alerta quando o preço baixar ou surgir um cupom de desconto. App instalável (PWA), gratuito e sem cadastro.
+
+👉 **Testar agora:** https://radar-de-precos-ten.vercel.app
+
+`Node.js` · `JavaScript` · `PWA` · `Web Scraping` · `Alertas de preço`
