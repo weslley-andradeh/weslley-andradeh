@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Weslley Andrade 👋
 
-<!--
-**weslley-andradeh/weslley-andradeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista Sênior na **F1rst Tecnologia**, formado em **Ciência da Computação** pela Universidade Paulista (2021).
 
-Here are some ideas to get you started:
+Especialista em **Java**, com sólida experiência em sistemas legados e de missão crítica, unindo o mundo mainframe às práticas modernas de observabilidade e inteligência artificial aplicada ao desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- **Linguagens e plataformas:** Java, COBOL, CICS
+- **Banco de dados:** DB2
+- **Observabilidade e busca:** Dynatrace, Elasticsearch
+- **IA aplicada ao desenvolvimento:** Devin, engenharia de prompts
+- **Cloud:** AWS (certificação AWS Essentials)
+
+## Sobre mim
+
+- 🎓 Ciência da Computação — Universidade Paulista (2021)
+- 💼 Analista Sênior na F1rst Tecnologia
+- ☁️ Certificado em AWS Essentials
+- 🚀 Interesse em projetos que conectem sistemas legados, performance e IA
